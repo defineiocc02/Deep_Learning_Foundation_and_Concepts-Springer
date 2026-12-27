@@ -1,14 +1,10 @@
-# Deep_Learning_Foundation_and_Concepts-Springer
-
-![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-fork-8250df?style=flat-square) ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%95%99%E6%9D%90%E4%BB%A3%E7%A0%81-6e7781?style=flat-square) ![技术栈](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Jupyter-6e7781?style=flat-square) ![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-2ea043?style=flat-square)
-
-> **这是 fork** · 上游：[BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer](https://github.com/BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer)
-> 本地增量：仅加入仓库身份声明，无代码改动。
-> 同步状态：落后上游 4 个提交（截至 2026-10-19），未合并。
-> 用途：教材配套代码的镜像，不在此仓库开发。
-> 验证范围：未独立重跑上游全部例程，未对教材全部推导作正确性认证；本账号增量以 [提交记录](https://github.com/defineiocc02/Deep_Learning_Foundation_and_Concepts-Springer/commits/main) 为准。
+> **Fork**　[BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer](https://github.com/BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer)
 >
-> 上游作者、版权和许可按原文件保留；下文“我们 / 本人 / This work”属于上游文档语境。
+> 这里保留教材与配套代码，原作者、版权与许可按上游文件保留。下文为原项目说明，未在本仓库独立复跑全部示例。
+>
+> [教材](Book/) · [示例代码](Code/) · [数据](Data/) · [习题解答](Solutions/) · [English](README_EN.md)
+
+---
 
 <h1 align="center">
 Deep Learning: Foundations and Concepts
